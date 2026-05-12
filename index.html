@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Bar do Doió</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="topo">
+    <!-- LOGO + SLOGAN -->
+    <div class="header">
+        <h1 class="logo">🍺 Bar do Doió</h1>
+        <p class="slogan">O melhor lugar para curtir com os amigos</p>
+    </div>
+
+    <!-- MENU -->
+    <div class="btn-group">
+        <a href="index.html" class="btn active">Início</a>
+        <a href="sobre.html" class="btn">Sobre</a>
+        <a href="consulta1.php" class="btn">Cardápio</a>
+        <a href="contato.html" class="btn">Contato</a>
+        <a href="https://wa.me/5599999999999" class="btn destaque">Pedido pelo WhatsApp</a>
+    </div>
+</div>
+
+    <!-- IMAGEM -->
+    <section class="banner">
+        <img src="bar.jpg" alt="Bar do Doió">
+    </section>
+
+<style>
+    .linha {
+        display: flex;
+        gap: 15px;
+        margin: 20px 0;
+        justify-content: center;
+        align-items: flex-start;
+        flex-wrap: wrap;
+    }
+
+    .coluna {
+        flex: 1;
+        min-width: 250px;
+        text-align: center;
+    }
+
+    .coluna label {
+        display: block;
+        margin-bottom: 10px;
+        font-weight: bold;
+        font-size: 20px;
+    }
+
+    .coluna input {
+        padding: 8px;
+        border: 1px solid #ccc;
+        border-radius: 5px;
+    }
+
+    .qr-code img {
+        width: 150px;
+        border-radius: 10px;
+    }
+
+    .mapa-container iframe {
+        width: 100%;
+        max-width: 300px;
+        height: 200px;
+        border: 0;
+        border-radius: 10px;
+    }
+
+    /* FOOTER */
+    .footer {
+        width: 100%;
+        text-align: center;
+        background-color: #F4B400; /* amarelo personalizado */
+        color: white;
+        padding: 15px 0;
+        margin-top: 30px;
+        font-size: 16px;
+    }
+
+    body {
+        margin: 0;
+        padding: 0;
+        font-family: Arial, sans-serif;
+    }
+</style>
+
+<body>
+
+<div class="linha">
+
+    <!-- COLUNA 1 -->
+    <div class="coluna">
+        <label>Cardápio</label>
+
+        <p>Escaneie o QR Code para acessar</p>
+
+        <div class="qr-code">
+            <img src="qrcode.jpg" alt="QR Code do Cardápio">
+        </div>
+
+        <p class="obs">(Sem preços para evitar desatualização)</p>
+    </div>
+
+    <!-- COLUNA 2 -->
+    <div class="coluna">
+	<br>
+        <label>Nosso Horário</label>
+	<br>
+        <p>Segunda a Domingo</p>
+   	<br>
+	<p>16:00h às 00:00h</p>
+    </div>
+
+    <!-- COLUNA 3 -->
+    <div class="coluna">
+        <label>📍 Nosso Endereço</label>
+
+        <p>Av. D, 435 - Jardim Vale Formoso - Orlândia/SP</p>
+
+        <div class="mapa-container">
+            <iframe 
+                src="https://www.google.com/maps?q=Av.+D,+435+-+Jardim+Vale+Formoso,+Orlandia+-+SP&output=embed"
+                allowfullscreen=""
+                loading="lazy">
+            </iframe>
+        </div>
+    </div>
+
+</div>
+
+<!-- FOOTER -->
+<footer class="footer">
+    © 2026 Bar do Doió
+</footer>
+
+</body>
+</html>
